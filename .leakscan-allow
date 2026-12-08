@@ -1,0 +1,5 @@
+# Reviewed false positive: the README describes gg-channels as a
+# "secret-redacting bot" (it removes secrets from messages); the word triggers
+# the eye-review pattern, not a credential.
+.leakscan-allow:.*
+README\.md:.*secret-redacting bot
