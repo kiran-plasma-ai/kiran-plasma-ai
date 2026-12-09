@@ -34,8 +34,8 @@
     <text x="20" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5f7183">decode · median</text>
     <text x="20" y="104" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#4dd0e1">152.5 tok/s</text>
 
-    <text x="130" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5f7183">prefill · median</text>
-    <text x="130" y="104" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffb03a">342.7</text>
+    <text x="130" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5f7183">prefill</text>
+    <text x="130" y="104" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffb03a">1,414.8</text>
 
     <rect x="20" y="122" width="190" height="6" rx="3" fill="#1c2733"/>
     <rect x="20" y="122" width="188" height="6" rx="3" fill="url(#accent)"/>
