@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="kiran-plasma-ai — real Qwen4 traffic on consumer AMD">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="kiran-plasma-ai — Qwen4 Ora 2.6bpw MTP4 Vulkan controlled benchmark on RX 6800 XT: 255.4 tok/s decode and 1,533.3 tok/s prefill at 4K">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b0f14"/>
@@ -23,23 +23,23 @@
 
   <text x="44" y="118" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#f0f6fc">kiran-plasma-ai</text>
   <text x="46" y="156" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#9fb0c0">Local LLM inference on a single RX 6800 XT — Rust, Vulkan, raw traces.</text>
-  <text x="46" y="190" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#5f7183">Rust · Vulkan · RDNA2 · Qwen4-35B-A3B · 128K context</text>
+  <text x="46" y="190" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#5f7183">Rust · Vulkan · RDNA2 · Qwen4 Ora 2.6bpw · 128K · MTP4</text>
 
   <g transform="translate(720 40)">
     <rect x="0" y="0" width="230" height="160" rx="14" fill="#0f1620" stroke="#243040"/>
     <rect x="14" y="14" width="202" height="34" rx="7" fill="#141d29" stroke="#243040"/>
     <circle cx="30" cy="31" r="5" fill="#ff6b35"/>
-    <text x="44" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9fb0c0">rustingstrata serve</text>
+    <text x="44" y="36" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9fb0c0">rustingstrata · bench</text>
 
-    <text x="20" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5f7183">decode · median</text>
-    <text x="20" y="104" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#4dd0e1">152.5 tok/s</text>
+    <text x="20" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5f7183">decode · 4K</text>
+    <text x="20" y="104" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#4dd0e1">255.4 tok/s</text>
 
-    <text x="130" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5f7183">prefill</text>
-    <text x="130" y="104" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffb03a">1,414.8</text>
+    <text x="130" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5f7183">prefill · 4K</text>
+    <text x="130" y="104" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffb03a">1,533.3</text>
 
     <rect x="20" y="122" width="190" height="6" rx="3" fill="#1c2733"/>
-    <rect x="20" y="122" width="188" height="6" rx="3" fill="url(#accent)"/>
-    <text x="20" y="148" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5f7183">936 req · 98.7% cache</text>
+    <rect x="20" y="122" width="189" height="6" rx="3" fill="url(#accent)"/>
+    <text x="20" y="148" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5f7183">MTP4 · 100% drafts · 10,496 experts</text>
   </g>
 
   <g transform="translate(640 52)" opacity="0.9">
