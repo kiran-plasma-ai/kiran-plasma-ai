@@ -32,7 +32,7 @@ I did not ship it.
 | [**benchmarks**](https://github.com/kiran-plasma-ai/benchmarks) `main` + 10 run branches | Consolidated branch-per-run benchmark repository (`main` is the branch map): `qwen4-iq2s` (IQ2_S install path, exact systemd unit, flag table, **2,212-row per-request CSV**, omp-vs-jcode harness comparison), `qwen4-ora26-v21` / `qwen4-ora26-v22`, `qwen4-ora26-v22-mtp4`, `qwen4-ora26-v29-mtp4`, `qwen4-q3k-v31-cardaligned`, and `inkling2-v21` / `inkling2-v22` / `inkling2-v31-pi` (Inkling 2 Mini UD-Q3_K_XL + pi LoRA, **595.6 tok/s** prefill / **55.1 tok/s** decode at pp 4K). |
 | [**rx6800xt-llama-cpp-benchmarks**](https://github.com/kiran-plasma-ai/rx6800xt-llama-cpp-benchmarks) | llama.cpp Vulkan on the same card: Qwen4-35B-A3B **129K-token prompt at 964 tok/s** prefill and 73.5 tok/s decode (10.35 Wh GPU energy), plus Inkling 2 Mini (26.4B MoE) build matrix, systemd units, setup notes and measured rates at depth. |
 | [**bonsai-vulkan-rdna2**](https://github.com/kiran-plasma-ai/bonsai-vulkan-rdna2) | Ternary Bonsai 2.5 on RDNA2: the missing Hadamard kernel, a Vulkan build recipe, and benchmarks. |
-| [**RustingStrata**](https://github.com/kiran-plasma-ai/RustingStrata) | Pure-Rust GGUF inference engine (upstream [RustingStudio](https://github.com/RustingStudio/RustingStrata)). Our fork's [`integration/v185-patches`](https://github.com/kiran-plasma-ai/RustingStrata/tree/integration/v185-patches) (25 commits on upstream v1.8.5) and [`integration/v184-engine`](https://github.com/kiran-plasma-ai/RustingStrata/tree/integration/v184-engine) add Inkling 2 + Qwen4 Ora service configs; upstream PRs open: [#443](https://github.com/RustingStudio/RustingStrata/pull/443) MoE profiling, [#444](https://github.com/RustingStudio/RustingStrata/pull/444) Inkling tiled prefill, [#445](https://github.com/RustingStudio/RustingStrata/pull/445) Qwen4 QSA gather prefill, [#446](https://github.com/RustingStudio/RustingStrata/pull/446) Inkling LoRA. |
+| [**RustingStrata**](https://github.com/kiran-plasma-ai/RustingStrata) | Pure-Rust GGUF inference engine (upstream [RustingStudio](https://github.com/RustingStudio/RustingStrata)). The fork tracks upstream closely; earlier integration work is preserved as [`archive/2026-12-21-*` tags](https://github.com/kiran-plasma-ai/RustingStrata/tags). Upstream PRs open: [#569](https://github.com/RustingStudio/RustingStrata/pull/569) 16-bit f16 ldkv4 fix for hd=64 attention on RADV, [#570](https://github.com/RustingStudio/RustingStrata/pull/570) XML tool-argument repair against the declared schema, [#571](https://github.com/RustingStudio/RustingStrata/pull/571) RDNA2 gemmi without cooperative matrices, [#572](https://github.com/RustingStudio/RustingStrata/pull/572) MoE Vulkan skip flag and worker backoff, [#573](https://github.com/RustingStudio/RustingStrata/pull/573) decode-kernel warmup at startup, [#574](https://github.com/RustingStudio/RustingStrata/pull/574) Inkling2 live stats. |
 | [**llm-visuals**](https://github.com/kiran-plasma-ai/llm-visuals) | Live truecolor terminal dashboard for a local LLM: tok/s, TTFT, GPU, context, MTP acceptance, layer and real expert routing. |
 
 ### 2. Agent tooling
@@ -93,17 +93,17 @@ launch flags. Corrections are published as commits, not edits in place.
 
 ## What I am working on
 
-- Inkling 2 and Qwen4 Ora 2.6bpw service configs on the fork's
-  [`integration/v185-patches`](https://github.com/kiran-plasma-ai/RustingStrata/tree/integration/v185-patches)
-  and [`integration/v184-engine`](https://github.com/kiran-plasma-ai/RustingStrata/tree/integration/v184-engine),
-  plus four open upstream RustingStrata PRs: [#443](https://github.com/RustingStudio/RustingStrata/pull/443)
-  (MoE sub-stage timing), [#444](https://github.com/RustingStudio/RustingStrata/pull/444)
-  (Inkling tiled prefill), [#445](https://github.com/RustingStudio/RustingStrata/pull/445)
-  (Qwen4 QSA gather prefill), and [#446](https://github.com/RustingStudio/RustingStrata/pull/446)
-  (Inkling LoRA).
-- Consolidating the RX 6800 XT benchmark runs into one branch-per-run repo with a
-  branch map on `main`: every number backed by a dated CSV or log and the systemd
-  unit that produced it.
+- Six upstream RustingStrata PRs in flight: [#569](https://github.com/RustingStudio/RustingStrata/pull/569)
+  (16-bit f16 ldkv4, hd=64 RADV fix), [#570](https://github.com/RustingStudio/RustingStrata/pull/570)
+  (XML tool-argument repair), [#571](https://github.com/RustingStudio/RustingStrata/pull/571)
+  (RDNA2 gemmi without cooperative matrices), [#572](https://github.com/RustingStudio/RustingStrata/pull/572)
+  (MoE Vulkan skip flag), [#573](https://github.com/RustingStudio/RustingStrata/pull/573)
+  (decode-kernel warmup), and [#574](https://github.com/RustingStudio/RustingStrata/pull/574)
+  (Inkling2 live stats); earlier integration branches live on as `archive/2026-12-21-*` tags on the fork.
+- Consolidated the RX 6800 XT benchmark runs into one branch-per-run repo
+  ([benchmarks](https://github.com/kiran-plasma-ai/benchmarks)) with a branch map
+  on `main`: every number backed by a dated CSV or log and the systemd unit that
+  produced it.
 - Agent tooling that survives real sessions: delegation, memory, phone control.
 
 * * *
