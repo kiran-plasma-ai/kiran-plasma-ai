@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="kiran-plasma-ai — 35B-class MoE inference on one RX 6800 XT with Rust and Vulkan. Qwen4 Q3_K on v1.8.8: 1,612 tok/s prefill, 110.3 tok/s decode at 20K context. Peak MTP4: 255.4 tok/s decode with 100% experts resident.">
+  <img src="assets/hero.svg" width="100%" alt="kiran-plasma-ai — 35B-class MoE inference on one RX 6800 XT with Rust and Vulkan on RustingStrata v1.8.8. Qwen4 Q3_K: 1,612 tok/s prefill and 110.3 tok/s decode. Inkling 2 Mini with Pi LoRA: 529 tok/s prefill and 52.5 tok/s decode.">
 </p>
 
 ## Who I am
@@ -29,12 +29,12 @@ No H100. No vibes-based benchmarking.
 
 Qwen4 sustained **74–90%** MTP draft acceptance at ~99% expert-cache hit; Inkling has no MTP head. Caveats (feet-to-crank anatomy, why token count differs) are documented in the [run log](https://github.com/kiran-plasma-ai/benchmarks/blob/qwen4-inkling-runbook/followup-20261221/RUNNING-QWEN4-AND-INKLING.md).
 
-**Controlled peaks & earlier runs** (different quants and engine builds — conditions stated per row):
+**Controlled peaks & earlier runs** (different quants and engine builds — conditions stated per row; Ora 2.6bpw rows are historical runs of a quant we no longer run):
 
 | Setup | Measured | Trace |
 |---|---|---|
-| Qwen4 Ora 2.6bpw MTP4 · v1.8.4 v22 · q4 KV · 128K (peak controlled bench) | **1,533.3 tok/s** prefill, **255.4 tok/s** decode at pp 4K (MTP 100%); **1,437.2 / 247.5** at pp 20K | [unit + CSV](https://github.com/kiran-plasma-ai/benchmarks/tree/qwen4-ora26-v22-mtp4) |
-| Same Ora model, real 8-turn jcode pelican agent task (observational, not controlled) | **31,283 output tokens in 319.9 s** wall; 110.4 tok/s weighted decode | [trace](https://github.com/kiran-plasma-ai/benchmarks/tree/qwen4-ora26-v22-mtp4) |
+| Historical — Qwen4 Ora 2.6bpw MTP4 · v1.8.4 v22 · q4 KV · 128K (retired quant, peak controlled bench) | **1,533.3 tok/s** prefill, **255.4 tok/s** decode at pp 4K (MTP 100%); **1,437.2 / 247.5** at pp 20K | [unit + CSV](https://github.com/kiran-plasma-ai/benchmarks/tree/qwen4-ora26-v22-mtp4) |
+| Historical — same retired Ora quant, 8-turn jcode pelican agent task (observational) | **31,283 output tokens in 319.9 s** wall; 110.4 tok/s weighted decode | [trace](https://github.com/kiran-plasma-ai/benchmarks/tree/qwen4-ora26-v22-mtp4) |
 | Qwen4-35B-A3B UD-IQ2_S · 128K/q4 · single slot | **1,414.8 / 97.5 tok/s** prefill/decode at 32K; 1,197.5 / 96.2 at 63K | [IQ2_S branch](https://github.com/kiran-plasma-ai/benchmarks/tree/qwen4-iq2s) |
 | Two 64K slots, all experts resident | 104.5 tok/s single stream, **135.7 tok/s aggregate** | [benchmarks](https://github.com/kiran-plasma-ai/benchmarks) |
 | llama.cpp Vulkan baseline · Qwen4 129,001-token prompt | **964 tok/s** prefill, 73.5 tok/s decode, 10.35 Wh GPU energy | [llama.cpp repo](https://github.com/kiran-plasma-ai/rx6800xt-llama-cpp-benchmarks) |

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">kiran-plasma-ai — local LLM inference on a single RX 6800 XT</title>
-  <desc id="hero-desc">35B-class MoE models on one 16 GB RX 6800 XT with Rust and Vulkan. Qwen4 Q3_K on RustingStrata v1.8.8 reaches 1,612 tok/s prefill and 110.3 tok/s decode at a 20K prompt; peak controlled MTP4 decode is 255.4 tok/s on Ora 2.6bpw with all 10,496 experts resident.</desc>
+  <desc id="hero-desc">35B-class MoE models on one 16 GB RX 6800 XT with Rust and Vulkan on RustingStrata v1.8.8. Qwen4 Q3_K reaches 1,612 tok/s prefill and 110.3 tok/s decode at a 20K prompt; Inkling 2 Mini with Pi LoRA reaches 529 tok/s prefill and 52.5 tok/s decode at a 16K prompt.</desc>
 
   <rect x="0.5" y="0.5" width="1199" height="339" rx="16" fill="#0d1117" stroke="#30363d"/>
 
@@ -30,15 +30,15 @@
     <text x="948" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#4dd0e1"><tspan font-size="40" font-weight="700">110.3</tspan><tspan font-size="20" fill="#9da7b3" dx="6">tok/s</tspan></text>
   </g>
 
-  <g id="proof-mtp4-peak">
+  <g id="proof-inkling">
     <rect x="704" y="180" width="440" height="124" rx="12" fill="#161b22" stroke="#30363d"/>
     <rect x="704" y="192" width="4" height="100" rx="2" fill="#ff6b35"/>
-    <text x="726" y="210" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="18" fill="#9da7b3">PEAK MTP4 · ORA 2.6BPW (v22)</text>
+    <text x="726" y="210" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="18" fill="#9da7b3">INKLING 2 MINI · v1.8.8 (v32)</text>
 
-    <text x="726" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#9da7b3">decode · 4K ctx</text>
-    <text x="724" y="288" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#f0f6fc"><tspan font-size="40" font-weight="700">255.4</tspan><tspan font-size="20" fill="#9da7b3" dx="6">tok/s</tspan></text>
+    <text x="726" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#9da7b3">prefill</text>
+    <text x="724" y="288" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#f0f6fc"><tspan font-size="40" font-weight="700">529</tspan><tspan font-size="20" fill="#9da7b3" dx="6">tok/s</tspan></text>
 
-    <text x="950" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#9da7b3">experts in VRAM</text>
-    <text x="948" y="288" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#ffb03a">100%</text>
+    <text x="950" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#9da7b3">decode · 16K ctx</text>
+    <text x="948" y="288" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#4dd0e1"><tspan font-size="38" font-weight="700">52.5</tspan><tspan font-size="20" fill="#9da7b3" dx="6">tok/s</tspan></text>
   </g>
 </svg>
