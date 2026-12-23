@@ -44,7 +44,7 @@ Qwen4 sustained **74–90%** MTP draft acceptance at ~99% expert-cache hit; Inkl
 
 **Inference & measurements**
 
-- **[benchmarks](https://github.com/kiran-plasma-ai/benchmarks)** — consolidated branch-per-run repository (`main` is the branch map; branches cover Qwen4 IQ2_S, Ora 2.6bpw v21/v22/MTP4, Q3_K card-aligned, and Inkling 2 Mini v21/v22/v31, each with dated CSVs and its unit file).
+- **[benchmarks](https://github.com/kiran-plasma-ai/benchmarks)** — consolidated branch-per-run repository (`main` is the branch map): current Qwen4 Q3_K card-aligned and Inkling 2 Mini runs, plus earlier Qwen4 IQ2_S runs — each with dated CSVs and its exact systemd unit. Earlier experiments stay archived on their own branches.
 - **[rx6800xt-llama-cpp-benchmarks](https://github.com/kiran-plasma-ai/rx6800xt-llama-cpp-benchmarks)** — llama.cpp Vulkan build matrix and measured rates on the same card.
 - **[bonsai-vulkan-rdna2](https://github.com/kiran-plasma-ai/bonsai-vulkan-rdna2)** — ternary Bonsai 2.5 on RDNA2: the missing Hadamard kernel, build recipe, and benchmarks.
 - **[RustingStrata](https://github.com/kiran-plasma-ai/RustingStrata)** — my fork of [RustingStudio/RustingStrata](https://github.com/RustingStudio/RustingStrata). `main` (`b5fd92b`) tracks upstream main (post-v1.8.8, `317800c0`) integrated with our Vulkan work — Muse GPU KV cache, decode attention, and batch projection fusion — while adopting upstream's QSA gather (#495) and cvec (#535) over our older local versions. Earlier integration branches live as [`archive/2026-12-21-*` tags](https://github.com/kiran-plasma-ai/RustingStrata/tags).
