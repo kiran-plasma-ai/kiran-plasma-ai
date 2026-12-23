@@ -47,7 +47,7 @@ Qwen4 sustained **74–90%** MTP draft acceptance at ~99% expert-cache hit; Inkl
 - **[benchmarks](https://github.com/kiran-plasma-ai/benchmarks)** — consolidated branch-per-run repository (`main` is the branch map; branches cover Qwen4 IQ2_S, Ora 2.6bpw v21/v22/MTP4, Q3_K card-aligned, and Inkling 2 Mini v21/v22/v31, each with dated CSVs and its unit file).
 - **[rx6800xt-llama-cpp-benchmarks](https://github.com/kiran-plasma-ai/rx6800xt-llama-cpp-benchmarks)** — llama.cpp Vulkan build matrix and measured rates on the same card.
 - **[bonsai-vulkan-rdna2](https://github.com/kiran-plasma-ai/bonsai-vulkan-rdna2)** — ternary Bonsai 2.5 on RDNA2: the missing Hadamard kernel, build recipe, and benchmarks.
-- **[RustingStrata](https://github.com/kiran-plasma-ai/RustingStrata)** — my fork of [RustingStudio/RustingStrata](https://github.com/RustingStudio/RustingStrata); earlier integration branches live as [`archive/2026-12-21-*` tags](https://github.com/kiran-plasma-ai/RustingStrata/tags).
+- **[RustingStrata](https://github.com/kiran-plasma-ai/RustingStrata)** — my fork of [RustingStudio/RustingStrata](https://github.com/RustingStudio/RustingStrata). `main` (`b5fd92b`) tracks upstream main (post-v1.8.8, `317800c0`) integrated with our Vulkan work — Muse GPU KV cache, decode attention, and batch projection fusion — while adopting upstream's QSA gather (#495) and cvec (#535) over our older local versions. Earlier integration branches live as [`archive/2026-12-21-*` tags](https://github.com/kiran-plasma-ai/RustingStrata/tags).
 - **[llm-visuals](https://github.com/kiran-plasma-ai/llm-visuals)** — live truecolor terminal dashboard: tok/s, TTFT, GPU, context, MTP acceptance, and expert routing.
 
 **Agent tooling**
@@ -74,7 +74,7 @@ Qwen4 sustained **74–90%** MTP draft acceptance at ~99% expert-cache hit; Inkl
 
 ## What I am working on
 
-- **Upstreaming the Vulkan fixes** to [RustingStudio/RustingStrata](https://github.com/RustingStudio/RustingStrata): [#569](https://github.com/RustingStudio/RustingStrata/pull/569) (16-bit f16 ldkv4 for hd=64), [#570](https://github.com/RustingStudio/RustingStrata/pull/570) (XML tool-argument repair), [#571](https://github.com/RustingStudio/RustingStrata/pull/571) (RDNA2 gemmi), [#572](https://github.com/RustingStudio/RustingStrata/pull/572) (MoE skip flag), [#573](https://github.com/RustingStudio/RustingStrata/pull/573) (decode-kernel warmup), and [#574](https://github.com/RustingStudio/RustingStrata/pull/574) (Inkling2 live stats) — all six mergeable with green CI as of 2026-12-22.
+- **Upstreaming the Vulkan fixes** to [RustingStudio/RustingStrata](https://github.com/RustingStudio/RustingStrata): [#574](https://github.com/RustingStudio/RustingStrata/pull/574) (Inkling2 live stats) is **merged upstream** and in fork `main`; five PRs remain open — [#569](https://github.com/RustingStudio/RustingStrata/pull/569) (16-bit f16 ldkv4 for hd=64), [#570](https://github.com/RustingStudio/RustingStrata/pull/570) (XML tool-argument repair), [#571](https://github.com/RustingStudio/RustingStrata/pull/571) (RDNA2 gemmi), [#572](https://github.com/RustingStudio/RustingStrata/pull/572) (MoE skip flag), and [#573](https://github.com/RustingStudio/RustingStrata/pull/573) (decode-kernel warmup).
 - **Agent tooling that survives real sessions:** delegation, durable memory, phone control.
 
 * * *
