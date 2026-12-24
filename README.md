@@ -74,7 +74,7 @@ Qwen4 sustained **74–90%** MTP draft acceptance at ~99% expert-cache hit; Inkl
 
 ## What I am working on
 
-- **Upstreaming the Vulkan fixes** to [RustingStudio/RustingStrata](https://github.com/RustingStudio/RustingStrata): [#574](https://github.com/RustingStudio/RustingStrata/pull/574) (Inkling2 live stats) is **merged upstream** and in fork `main`; five PRs remain open — [#569](https://github.com/RustingStudio/RustingStrata/pull/569) (16-bit f16 ldkv4 for hd=64), [#570](https://github.com/RustingStudio/RustingStrata/pull/570) (XML tool-argument repair), [#571](https://github.com/RustingStudio/RustingStrata/pull/571) (RDNA2 gemmi), [#572](https://github.com/RustingStudio/RustingStrata/pull/572) (MoE skip flag), and [#573](https://github.com/RustingStudio/RustingStrata/pull/573) (decode-kernel warmup).
+- **Upstreaming the Vulkan and worker fixes** to [RustingStudio/RustingStrata](https://github.com/RustingStudio/RustingStrata): five open PRs — [#570](https://github.com/RustingStudio/RustingStrata/pull/570) (string-encoded number repair in XML tool arguments), [#571](https://github.com/RustingStudio/RustingStrata/pull/571) (opt-in RDNA2 gemmi single-buffering), [#572](https://github.com/RustingStudio/RustingStrata/pull/572) (Vulkan MoE skip flag), [#573](https://github.com/RustingStudio/RustingStrata/pull/573) (decode-kernel warmup), and [#603](https://github.com/RustingStudio/RustingStrata/pull/603) (worker polling backoff); [#574](https://github.com/RustingStudio/RustingStrata/pull/574) (Inkling2 live stats) is **merged upstream**.
 - **Agent tooling that survives real sessions:** delegation, durable memory, phone control.
 
 * * *
